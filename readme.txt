@@ -4,11 +4,11 @@ Tags: rive, animation, block, gutenberg, media
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 0.1.2
+Stable tag: 0.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Embed Rive (.riv) animations in the block editor. Free version: pick a file from the media library, set canvas size, optional accessible name. A MotionPlayer Pro upgrade is planned for advanced player controls.
+Embed Rive (.riv) animations with a Gutenberg block. Pick a file from the Media Library, set canvas size, and play on the front end.
 
 == Description ==
 
@@ -52,6 +52,9 @@ No. Playback requires JavaScript and a browser with WebGL2 support.
 
 == Upgrade Notice ==
 
+= 0.1.3 =
+Shortens the plugin directory listing description to meet WordPress.org limits.
+
 = 0.1.2 =
 Embeds the Rive WebAssembly payload in JavaScript instead of shipping a `.wasm` file.
 
@@ -62,6 +65,9 @@ Bundles the Rive WebGL2 runtime locally (no CDN dependency).
 Initial WordPress.org release of the free MotionPlayer for Rive block.
 
 == Changelog ==
+
+= 0.1.3 =
+* Shorten readme short description for the WordPress.org plugin directory (150 character limit).
 
 = 0.1.2 =
 * Embed the Rive WebAssembly binary in `rive-wasm.js` (WordPress.org does not permit `.wasm` files in plugin zips).
