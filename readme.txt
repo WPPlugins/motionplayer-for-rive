@@ -2,9 +2,9 @@
 Contributors: darinnj
 Tags: rive, animation, block, gutenberg, media
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.5
+Stable tag: 0.1.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,9 @@ No. Playback requires JavaScript and a browser with WebGL2 support.
 
 == Upgrade Notice ==
 
+= 0.1.6 =
+Confirms compatibility with WordPress 7.1.
+
 = 0.1.5 =
 Add second plugin screenshot for the WordPress.org directory listing.
 
@@ -76,6 +79,9 @@ Bundles the Rive WebGL2 runtime locally (no CDN dependency).
 Initial WordPress.org release of the free MotionPlayer for Rive block.
 
 == Changelog ==
+
+= 0.1.6 =
+* Confirm compatibility with WordPress 7.1 (Tested up to updated).
 
 = 0.1.5 =
 * Add second plugin screenshot for the WordPress.org directory listing.
