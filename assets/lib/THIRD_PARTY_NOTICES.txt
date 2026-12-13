@@ -1,4 +1,4 @@
-@rive-app/webgl2 (v2.35.0)
+@rive-app/webgl2 (v2.59.0)
 --------------------------
 Source: https://github.com/rive-app/rive-wasm
 License: MIT

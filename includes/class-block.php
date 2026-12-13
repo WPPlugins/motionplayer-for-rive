@@ -17,7 +17,7 @@ class Motion_Player_Rive_Block {
 	/**
 	 * @rive-app/webgl2 version (bundled under assets/lib/ — Rive Renderer for shadows, gradients, blends).
 	 */
-	const RIVE_RUNTIME_VERSION = '2.35.0';
+	const RIVE_RUNTIME_VERSION = '2.59.0';
 
 	/**
 	 * Register hooks.
